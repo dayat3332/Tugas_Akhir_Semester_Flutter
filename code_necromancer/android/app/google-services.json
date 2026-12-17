@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "113221632978",
+    "project_id": "codenecomencer",
+    "storage_bucket": "codenecomencer.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:113221632978:android:59366d1b95a24d888cbe0b",
+        "android_client_info": {
+          "package_name": "com.example.CodeNecomencer"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "113221632978-lm2vfqac5l0bvnn6jsf3btj6u319f4us.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.CodeNecomencer",
+            "certificate_hash": "f26965ee87d13c076690cbc296b45de3f972b29f"
+          }
+        },
+        {
+          "client_id": "113221632978-l2uo4qu59hbahcbsfshvfs4oksrap38h.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfubqF3I6-DJyTXC1xFs-_3fBfnTqFJzc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "113221632978-l2uo4qu59hbahcbsfshvfs4oksrap38h.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,26 @@
+# Materi PDF dosen & template mentah (tidak perlu di-push ke repo kode)
+08_*.pdf
+09_*.pdf
+10_*.pdf
+11_*.pdf
+12_*.pdf
+13_*.pdf
+14_*.pdf
+15_*.pdf
+\[rev\]*.docx
+
+# Flutter / Dart build artifacts
+code_necromancer/build/
+code_necromancer/.dart_tool/
+code_necromancer/.flutter-plugins
+code_necromancer/.flutter-plugins-dependencies
+code_necromancer/android/.gradle/
+code_necromancer/android/local.properties
+
+# Node.js dependencies
+code_necromancer/realtime_server/node_modules/
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+*.log
